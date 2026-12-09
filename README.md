@@ -24,6 +24,8 @@
 
 ## التحميل والتركيب
 
+[شرح التركيب بالصور وأسماء ملفات Steam وEpic وXbox](docs/install/README.md)
+
 حمّل **`Silksong-Dialects-Arabic-1.1.zip`** من [صفحة الإصدارات](https://github.com/EEEjX/silksong-gulf-arabic/releases)، وفك الضغط كاملًا، ثم شغّل `Install-Arabic.bat` بعد إغلاق اللعبة. سيبحث المثبّت عن مجلد اللعبة؛ ويمكنك تحديده يدويًا. افتح اللعبة واختر **English** من قائمة اللغات.
 
 الإصدار المدعوم هو **Steam على Windows، نسخة اللعبة 1.0.30000** بعد تثبيت **ArabPatch v1.5.0**. في [صفحة ArabPatch](https://arabpatch.com/games/hollow-knight-silksong/)، انزل إلى **التحديثات السابقة للتعريب** واختر **تحميل إصدار التعريب v1.5.0**. لا تستخدم زر التحميل الرئيسي لإصدار أحدث؛ توافقه مع هذه الحزمة غير مختبَر.
